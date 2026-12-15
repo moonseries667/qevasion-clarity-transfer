@@ -1,0 +1,67 @@
+seed: 42
+
+paths:
+  results_dir: results
+  figures_dir: figures
+  logs_dir: logs
+  checkpoints_dir: checkpoints
+  cache_dir: data_cache
+
+qevasion:
+  dataset_name: ailsntua/QEvasion
+  val_ratio: 0.15
+  group_col_priority:
+    - title
+    - president
+  label_names:
+    - Clear Reply
+    - Ambivalent Reply
+    - Clear Non-Reply
+
+qnli:
+  dataset_name: nyu-mll/glue
+  subset: qnli
+  fallback_dataset: glue
+  train_pool_size: 20000
+  val_size: 2000
+  efficiency_ratios:
+    - 0.1
+    - 0.3
+    - 1.0
+  label_names:
+    - entailment
+    - not_entailment
+
+baselines:
+  tfidf:
+    max_features: 30000
+    min_df: 2
+    max_iter: 1000
+    C: 1.0
+  sentence_transformer:
+    model_name: sentence-transformers/all-MiniLM-L6-v2
+    batch_size: 128
+    max_iter: 1000
+    C: 1.0
+
+transformer:
+  model_name: roberta-base
+  max_length: 512
+  question_max_tokens: 96
+  head_ratio: 0.65
+  epochs: 5
+  qnli_epochs: 3
+  lr: 2.0e-5
+  weight_decay: 0.01
+  warmup_ratio: 0.1
+  max_grad_norm: 1.0
+  early_stopping_patience: 2
+  batch_size_gpu_high: 16
+  batch_size_gpu_mid: 8
+  batch_size_cpu: 4
+  grad_accum_target_effective: 16
+  use_class_weights: true
+  class_weight_power: 0.5
+
+figures:
+  dpi: 300

@@ -1,0 +1,8 @@
+split,num_samples,missing_q,missing_a,duplicate_pairs,avg_q_words,avg_q_chars,avg_a_words,avg_a_chars,a_words_p50,a_words_p90,a_words_p95,label_distribution
+QEvasion_train_val,3448,0,0,76,14.46,84.28,293.57,1663.32,207.0,698.0,888.3,Clear Reply:1052(30.5%); Ambivalent Reply:2040(59.2%); Clear Non-Reply:356(10.3%)
+QEvasion_train,3228,0,0,74,14.32,83.45,290.46,1645.17,193.5,705.0,889.6,Clear Reply:971(30.1%); Ambivalent Reply:1918(59.4%); Clear Non-Reply:339(10.5%)
+QEvasion_val,220,0,0,2,16.5,96.44,339.3,1929.67,296.0,691.0,739.0,Clear Reply:81(36.8%); Ambivalent Reply:122(55.5%); Clear Non-Reply:17(7.7%)
+QEvasion_test,308,0,0,0,15.26,88.37,326.31,1856.25,291.5,672.7,814.0,Clear Reply:79(25.7%); Ambivalent Reply:206(66.9%); Clear Non-Reply:23(7.5%)
+QNLI_train_pool,20000,0,0,0,9.94,58.51,26.46,165.17,24.0,42.0,49.0,entailment:10001(50.0%); not_entailment:9999(50.0%)
+QNLI_val,2000,0,0,0,9.85,58.13,26.94,168.16,24.5,43.0,49.0,entailment:1000(50.0%); not_entailment:1000(50.0%)
+QNLI_test,5463,0,0,0,10.04,58.93,27.59,171.21,25.0,45.0,54.0,entailment:2702(49.5%); not_entailment:2761(50.5%)

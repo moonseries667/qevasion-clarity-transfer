@@ -1,0 +1,6 @@
+{
+  "seed": 42,
+  "tfidf_macro_f1_diff": 0.0,
+  "st_lr_macro_f1_diff": 0.0,
+  "deterministic_pass": true
+}
